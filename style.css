@@ -1,0 +1,36 @@
+body {
+    background-color: lightblue;
+    font-family: Arial;
+    text-align: center;
+
+}
+
+h1{
+    color: darkblue;
+    font-size: 35px;
+}
+
+input{
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+button{
+    padding: 10px;
+    margin: 8px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: darkblue;
+}
+
+h2{
+    color: green;
+}
